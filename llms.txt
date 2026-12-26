@@ -1,0 +1,37 @@
+# Gullseye — Seaside Archery (물새포 궁사)
+
+> Gullseye is a casual archery game for phones, now in development. At a seaside range you read the wind and loose an arrow at the ringed target standing on its wooden post. One round takes about a minute. Rounds stretch from 30 m out to 210 m.
+
+Gullseye is a single-player mobile game by ipe() (https://ipe.rest/). It is in development and has NOT been released: no store page, release date or final price exists yet. This site is the game's home page.
+
+## Key facts
+
+- Casual archery game, single player. Eight distances, 30 m to 210 m.
+- Press and hold to draw, tilt for angle, and release with one hand; a round lasts about one minute.
+- Planned free, with no ads.
+- Planned for iOS and Android, in 12 languages.
+- Coming soon. The game is being prepared for iOS and Android.
+
+## Pages
+
+- [Home](https://gullseye.ipe.rest/): Gullseye is a seaside archery game for your phone. At a range by the water you read the wind, hold the bow for the right moment, and let an arrow fly at the round target mounted on its wooden stand. Rounds run from 30 m out to 210 m in eight steps, and one round takes about a minute.
+- [Contact](https://gullseye.ipe.rest/contact/)
+- [How to Play](https://gullseye.ipe.rest/play/)
+- [Privacy Policy](https://ipe.rest/en/legal/privacy/)
+- [Terms of Use](https://ipe.rest/en/legal/terms/)
+
+## Journal
+
+RSS: https://gullseye.ipe.rest/journal/feed.xml
+
+- [What Gullseye is, and why we are making it](https://gullseye.ipe.rest/journal/2026-12-22-what-gullseye-is/): A seaside archery game: draw the bow at sunset, read the wind and hit the ringed target on its wooden stand. One round takes about a minute. Why ipe() is making it.
+
+Every post is available in all 12 languages, each under /<code>/journal/ (English at /journal/).
+
+## Languages
+
+The site is available in 12 languages (English and Korean are written by hand, the others are AI translations): English, 한국어, 日本語, 繁體中文, Español, Português (Brasil), Français, Deutsch, Bahasa Indonesia, ไทย, Tiếng Việt, Türkçe. Each language lives under /<code>/ (English at the root).
+
+## Contact and operator
+
+Davy Kim (ipe Studio) — ipe.haven@gmail.com
