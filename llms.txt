@@ -34,4 +34,4 @@ The site is available in 12 languages (English and Korean are written by hand, t
 
 ## Contact and operator
 
-Davy Kim (ipe Studio) — ipe.haven@gmail.com
+Davy Kim (ipe Studio) — privacy@ipe.rest
